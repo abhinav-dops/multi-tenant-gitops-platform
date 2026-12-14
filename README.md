@@ -8,7 +8,7 @@ A production-style internal developer platform built from scratch on Kubernetes,
 
 ## Overview
 
-This platform allows engineering teams to be onboarded as isolated tenants on a shared Kubernetes cluster. Each tenant gets dedicated infrastructure provisioned automatically — namespace, resource quotas, RBAC, and network policies — with their application deployed and managed entirely through Git.
+This platform allows engineering teams to be onboarded as isolated tenants on a shared Kubernetes cluster. Each tenant gets dedicated infrastructure provisioned automatically - namespace, resource quotas, RBAC, and network policies — with their application deployed and managed entirely through Git.
 
 A single command onboards a new tenant end-to-end in under 2 minutes.
 
